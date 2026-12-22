@@ -73,7 +73,6 @@ document.querySelectorAll('.copy-trigger').forEach(button => {
             clearTimeout(toastTimeout);
             toastTimeout = setTimeout(() => toast.classList.remove('show'), 2500);
         } catch {
-            // Fallback if clipboard API is unavailable
             window.prompt('Copy to clipboard:', text);
         }
     });
