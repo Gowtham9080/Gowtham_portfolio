@@ -3,153 +3,463 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gowtham Rajendran | Enterprise Java Developer</title>
+    <meta name="description" content="Gowtham R — Java Software Engineer with 3 years of experience in enterprise banking, KYC, Bank Reconciliation, Audit, and BRF Reporting systems.">
+    <title>Gowtham R | Java Software Engineer</title>
+
     <!-- Modern Typography -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- Sticky Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" id="navbar">
         <div class="container nav-container">
-            <a href="#" class="logo">Gowtham<span>R</span></a>
-            <ul class="nav-links">
+            <a href="#" class="logo">Gowtham<span>.R</span></a>
+
+            <ul class="nav-links" id="navLinks">
                 <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Work</a></li>
-                <!-- VIEW RESUME LINK -->
-                <li><a href="Gowtham_Rajendran_Resume.pdf" target="_blank" class="nav-resume-link">View Resume</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="Gowtham_Rajendran_Resume.pdf" target="_blank" rel="noopener noreferrer" class="nav-resume-link">Resume <i class="fas fa-arrow-up-right-from-square"></i></a></li>
             </ul>
-            <a href="mailto:r2000gowtham@gmail.com" class="btn-hire">Hire Me</a>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn-hire">Hire Me</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header class="hero">
-        <div class="container hero-grid">
-            <div class="hero-text">
-                <div class="status-badge"><span class="dot"></span> Open to New Opportunities</div>
-                <h1>Building High-Performance <span class="gradient-text">Banking Audit</span> Systems.</h1>
-                <p>Java Developer with 2+ years of expertise in SNAP Audit modules, BRF Reporting, and KYC compliance. Specialized in Spring Boot, iBATIS, and SQL Optimization.</p>
-                
-                <div class="hero-actions">
-                    <!-- DOWNLOAD RESUME BUTTON -->
-                    <a href="Gowtham_Rajendran_Resume.pdf" download class="btn-primary">
-                        <i class="fas fa-file-download"></i> Download CV
-                    </a>
-                    <!-- LINKEDIN LINK -->
-                    <a href="https://linkedin.com/in/gowthamrajendran3920" target="_blank" class="btn-secondary">
-                        <i class="fab fa-linkedin"></i> LinkedIn
-                    </a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="img-frame">
-                    <img src="images/Gowtham Rajendran.jpeg" alt="Gowtham Rajendran">
-                    <div class="exp-badge"><b>2+</b> Years<br>Experience</div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Skills Bar -->
-    <div class="skills-ticker">
-        <div class="ticker-content">
-            <span>JAVA</span><span>SPRING BOOT</span><span>ORACLE PL/SQL</span><span>iBATIS</span><span>JASPER REPORTS</span><span>REST APIs</span><span>MS SQL SERVER</span>
-        </div>
-    </div>
-
-    <!-- Experience Section -->
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title">Career Path</h2>
-            <div class="modern-timeline">
-                <div class="timeline-box">
-                    <div class="timeline-info">
-                        <h3>Software Engineer</h3>
-                        <p class="company">NCS SoftSolutions, Dharmapuri</p>
-                        <span class="period">Mar 2026 — Present</span>
+    <main>
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-glow"></div>
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <div class="status-badge">
+                        <span class="dot"></span>
+                        <span>Chennai, India &bull; Open to Opportunities</span>
                     </div>
-                    <div class="timeline-desc">
-                        <p>Leading the development of banking audit modules. Key focus on SQL performance tuning and regulatory compliance for enterprise audit trails.</p>
-                        <div class="tech-pills"><span>JSP</span><span>Servlets</span><span>iBATIS</span><span>JDBC</span></div>
+                    <h1>Engineering Reliable <span class="gradient-text">Enterprise Banking</span> Systems.</h1>
+                    <p>
+                        Java Software Engineer with <strong>3 years of experience</strong> building scalable core banking, KYC compliance, financial reconciliation, audit, and BRF reporting applications.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="Gowtham_Rajendran_Resume.pdf" download class="btn-primary">
+                            <i class="fas fa-file-arrow-down"></i> Download Resume
+                        </a>
+                        <a href="https://linkedin.com/in/gowthamrajendran3920" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                            <i class="fab fa-linkedin"></i> LinkedIn
+                        </a>
+                        <a href="https://github.com/gowtham908" target="_blank" rel="noopener noreferrer" class="btn-icon-outline" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <span class="metric-value">3+</span>
+                            <span class="metric-label">Years Experience</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <span class="metric-value">4+</span>
+                            <span class="metric-label">Enterprise Banking Products</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <span class="metric-value">UAE &amp; IN</span>
+                            <span class="metric-label">Banking Deployments</span>
+                        </div>
                     </div>
                 </div>
 
-                <div class="timeline-box">
-                    <div class="timeline-info">
-                        <h3>Analyst</h3>
-                        <p class="company">Bornfire Innovations Pvt. Ltd., Salem</p>
-                        <span class="period">Oct 2023 — Feb 2026</span>
-                    </div>
-                    <div class="timeline-desc">
-                        <p>Developed core KYC systems and automated financial reporting for international banking clients (UAE/Dubai). Reduced manual effort by 40% using Jasper Reports.</p>
-                        <div class="tech-pills"><span>Spring Boot</span><span>Oracle</span><span>Jasper Reports</span></div>
+                <div class="hero-visual">
+                    <div class="img-frame">
+                        <img src="images/Gowtham Rajendran.jpeg" alt="Gowtham R - Java Software Engineer" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="img-fallback">GR</div>
+                        <div class="exp-badge">
+                            <div class="exp-icon"><i class="fab fa-java"></i></div>
+                            <div>
+                                <b>3 Years</b>
+                                <span>Enterprise Java</span>
+                            </div>
+                        </div>
+                        <div class="stack-float-card">
+                            <span class="mono-tag">Spring Boot &bull; Oracle PL/SQL</span>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </header>
 
-    <!-- Project Spotlight -->
-    <section id="projects" class="section bg-dark">
-        <div class="container">
-            <h2 class="section-title text-white">Core Audit & Reporting Work</h2>
-            <div class="project-grid">
-                <!-- SNAP Audit -->
-                <div class="project-card">
-                    <div class="card-icon"><i class="fas fa-shield-halved"></i></div>
-                    <h3>SNAP Audit & IS Audit</h3>
-                    <p>End-to-end audit workflow module with compliance validations and management reporting. Resolved production issues for regulatory adherence.</p>
-                    <div class="card-footer">
-                        <span>MS SQL Server</span><span>iBATIS</span>
-                    </div>
+        <!-- Seamless Tech Marquee -->
+        <div class="skills-ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <div class="ticker-content">
+                    <span>JAVA</span><span>SPRING BOOT</span><span>SPRING MVC</span><span>HIBERNATE / JPA</span><span>ORACLE PL/SQL</span><span>MS SQL SERVER</span><span>RESTFUL APIs</span><span>iBATIS</span><span>JASPERREPORTS</span><span>JSP &amp; SERVLETS</span>
                 </div>
-                <!-- BRF Reporting -->
-                <div class="project-card highlight-card">
-                    <div class="card-icon"><i class="fas fa-chart-line"></i></div>
-                    <h3>BRF Reporting System</h3>
-                    <p>Automated reconciliation and compliance templates. Integrated business validation logic directly into the automated pipeline.</p>
-                    <div class="card-footer">
-                        <span>Jasper Reports</span><span>Oracle</span>
-                    </div>
-                </div>
-                <!-- KYC -->
-                <div class="project-card">
-                    <div class="card-icon"><i class="fas fa-user-check"></i></div>
-                    <h3>KYC Platform</h3>
-                    <p>UAE-regulation compliant onboarding system with automated identity verification for core banking systems.</p>
-                    <div class="card-footer">
-                        <span>REST APIs</span><span>Spring Boot</span>
-                    </div>
+                <div class="ticker-content">
+                    <span>JAVA</span><span>SPRING BOOT</span><span>SPRING MVC</span><span>HIBERNATE / JPA</span><span>ORACLE PL/SQL</span><span>MS SQL SERVER</span><span>RESTFUL APIs</span><span>iBATIS</span><span>JASPERREPORTS</span><span>JSP &amp; SERVLETS</span>
                 </div>
             </div>
         </div>
-    </section>
+
+        <!-- About / Summary Section -->
+        <section id="about" class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01 / PROFILE</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                <div class="about-bento">
+                    <div class="about-main-card">
+                        <h3>Java Backend &amp; Enterprise Product Specialist</h3>
+                        <p>
+                            I am a <strong>Java Software Engineer</strong> with 3 years of hands-on experience in software design, backend architecture, and enterprise product development for banking applications. My core focus spans <strong>Java, Spring Boot, Spring MVC, Hibernate/JPA, JSP, Servlets, JDBC</strong>, and relational database optimization with <strong>Oracle SQL, PL/SQL, and Microsoft SQL Server</strong>.
+                        </p>
+                        <p>
+                            I thrive on translating complex banking workflows and regulatory requirements into clean, modular, and secure backend systems—covering <strong>KYC compliance, Bank Reconciliation, Banking Audit, and BRF Reporting</strong>.
+                        </p>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight-tile">
+                            <i class="fas fa-shield-halved"></i>
+                            <div>
+                                <h4>Application Security &amp; Audit</h4>
+                                <p>Validation, audit trails, and regulatory accuracy across core modules.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-tile">
+                            <i class="fas fa-database"></i>
+                            <div>
+                                <h4>Database Performance</h4>
+                                <p>Tuned Oracle SQL queries &amp; PL/SQL procedures for high-volume data.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-tile">
+                            <i class="fas fa-bug-slash"></i>
+                            <div>
+                                <h4>Debugging &amp; RCA</h4>
+                                <p>Unit testing, root-cause analysis, and rapid production issue fixes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="section section-alt reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02 / STACK</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <p class="section-subtitle">Technologies and domain practices I use to build production banking systems.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-card-head">
+                            <i class="fas fa-code"></i>
+                            <h3>Languages &amp; Frameworks</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>Spring MVC</span>
+                            <span>Hibernate / JPA</span>
+                            <span>JSP</span>
+                            <span>Servlets</span>
+                            <span>JDBC</span>
+                            <span>iBATIS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-card-head">
+                            <i class="fas fa-database"></i>
+                            <h3>Databases</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span>Oracle</span>
+                            <span>SQL</span>
+                            <span>PL/SQL</span>
+                            <span>Microsoft SQL Server</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-card-head">
+                            <i class="fas fa-globe"></i>
+                            <h3>Web &amp; APIs</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span>RESTful APIs</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-card-head">
+                            <i class="fas fa-screwdriver-wrench"></i>
+                            <h3>Tools &amp; Technologies</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span>Apache Tomcat</span>
+                            <span>Maven</span>
+                            <span>Git</span>
+                            <span>Eclipse</span>
+                            <span>JasperReports</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card skill-card-wide">
+                        <div class="skill-card-head">
+                            <i class="fas fa-building-columns"></i>
+                            <h3>Domain &amp; Practices</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span>Banking Audit</span>
+                            <span>KYC Compliance</span>
+                            <span>Financial Reconciliation</span>
+                            <span>Software Design</span>
+                            <span>Agile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03 / CAREER</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                </div>
+
+                <div class="modern-timeline">
+                    <!-- NCS SoftSolutions -->
+                    <div class="timeline-box">
+                        <div class="timeline-info">
+                            <span class="period-badge active-period">March 2026 &ndash; Present</span>
+                            <h3>Software Engineer</h3>
+                            <p class="company">NCS SoftSolutions</p>
+                            <span class="location"><i class="fas fa-location-dot"></i> Chennai, India</span>
+                        </div>
+                        <div class="timeline-desc">
+                            <ul class="exp-list">
+                                <li>Develop and maintain Java enterprise products supporting core banking, security, and audit workflows.</li>
+                                <li>Build backend modules using Java, Spring MVC, JSP, Servlets, JDBC, and RESTful APIs.</li>
+                                <li>Translate business requirements and flowcharts into modular software design and data validations.</li>
+                                <li>Perform unit testing, debugging software, root-cause analysis, optimization, and production fixes.</li>
+                                <li>Integrate application logic with database operations for reliable transaction and audit processing.</li>
+                                <li>Collaborate in Agile sprints with strong communication, prioritizing tasks and peer code reviews.</li>
+                            </ul>
+                            <div class="tech-pills">
+                                <span>Java</span><span>Spring MVC</span><span>JSP</span><span>Servlets</span><span>JDBC</span><span>RESTful APIs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bornfire Innovations -->
+                    <div class="timeline-box">
+                        <div class="timeline-info">
+                            <span class="period-badge">October 2023 &ndash; February 2026</span>
+                            <h3>Analyst</h3>
+                            <p class="company">Bornfire Innovations Pvt. Ltd.</p>
+                            <span class="location"><i class="fas fa-location-dot"></i> Salem, India</span>
+                        </div>
+                        <div class="timeline-desc">
+                            <ul class="exp-list">
+                                <li>Developed KYC, Bank Reconciliation, and BRF Reporting banking products in Java and Spring Boot.</li>
+                                <li>Built RESTful APIs supporting backend software architecture, data integration, and DB workflows.</li>
+                                <li>Designed and optimized Oracle SQL queries and PL/SQL procedures for banking data processing.</li>
+                                <li>Implemented KYC validations, data security, reconciliation workflows, and regulatory report mapping.</li>
+                                <li>Automated financial and regulatory PDF/Excel report generation using JasperReports.</li>
+                                <li>Collaborated with teams on software troubleshooting, prioritizing root-cause analysis and fixes.</li>
+                            </ul>
+                            <div class="tech-pills">
+                                <span>Java</span><span>Spring Boot</span><span>Oracle SQL</span><span>PL/SQL</span><span>JasperReports</span><span>REST APIs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Spotlight -->
+        <section id="projects" class="section bg-dark reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag tag-dark">04 / PROJECTS</span>
+                    <h2 class="section-title text-white">Enterprise Banking Projects</h2>
+                    <p class="section-subtitle text-muted-dark">Production banking modules engineered for compliance, auditing, and reconciliation.</p>
+                </div>
+
+                <div class="project-grid">
+                    <!-- Bank Reconciliation System -->
+                    <div class="project-card highlight-card">
+                        <div class="card-top">
+                            <div class="card-icon"><i class="fas fa-scale-balanced"></i></div>
+                            <span class="client-badge">Bank of Baroda, Dubai</span>
+                        </div>
+                        <h3>Bank Reconciliation System</h3>
+                        <ul class="project-bullets">
+                            <li>Built transaction matching and reconciliation modules using Java, Spring Boot, Oracle, and SQL.</li>
+                            <li>Developed REST APIs and automated PDF/Excel reconciliation reports using JasperReports.</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span>Java</span><span>Spring Boot</span><span>Oracle SQL</span><span>JasperReports</span>
+                        </div>
+                    </div>
+
+                    <!-- SNAP, Revenue Audit & IS Audit -->
+                    <div class="project-card">
+                        <div class="card-top">
+                            <div class="card-icon"><i class="fas fa-shield-halved"></i></div>
+                            <span class="client-badge">Core Banking Audit</span>
+                        </div>
+                        <h3>SNAP, Revenue Audit &amp; IS Audit</h3>
+                        <ul class="project-bullets">
+                            <li>Implemented banking audit modules using Java and Spring MVC covering validation and audit trails.</li>
+                            <li>Supported debugging software, issue analysis, and production enhancements across core audit modules.</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span>Java</span><span>Spring MVC</span><span>Audit Trails</span><span>SQL</span>
+                        </div>
+                    </div>
+
+                    <!-- KYC System -->
+                    <div class="project-card">
+                        <div class="card-top">
+                            <div class="card-icon"><i class="fas fa-user-check"></i></div>
+                            <span class="client-badge">Compliance &amp; Onboarding</span>
+                        </div>
+                        <h3>KYC System</h3>
+                        <ul class="project-bullets">
+                            <li>Built customer onboarding and KYC validation modules using Java, Spring Boot, Oracle, and SQL.</li>
+                            <li>Developed RESTful APIs and backend workflows to streamline customer data processing.</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span>Java</span><span>Spring Boot</span><span>Oracle</span><span>REST APIs</span>
+                        </div>
+                    </div>
+
+                    <!-- BRF Reporting System -->
+                    <div class="project-card">
+                        <div class="card-top">
+                            <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                            <span class="client-badge">Regulatory Reporting</span>
+                        </div>
+                        <h3>BRF Reporting System</h3>
+                        <ul class="project-bullets">
+                            <li>Developed BRF reporting modules covering report mapping, validation, business logic, and PL/SQL.</li>
+                            <li>Automated monthly PDF and Excel regulatory report generation for compliance reporting.</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span>Java</span><span>PL/SQL</span><span>Validation</span><span>PDF/Excel</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">05 / EDUCATION</span>
+                    <h2 class="section-title">Academic Background</h2>
+                </div>
+
+                <div class="education-card">
+                    <div class="edu-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="edu-content">
+                        <div class="edu-top">
+                            <div>
+                                <h3>Bachelor of Engineering in Computer Science and Engineering</h3>
+                                <p class="edu-college">K.S.R. College of Engineering &bull; Tiruchengode, India</p>
+                            </div>
+                            <span class="edu-year">2022</span>
+                        </div>
+                        <div class="edu-meta">
+                            <span class="cgpa-badge"><i class="fas fa-award"></i> CGPA: 8.25</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer / Contact -->
     <footer id="contact" class="footer">
         <div class="container">
-            <div class="footer-cta">
-                <h2>Ready to scale your banking backend?</h2>
-                <p>Currently accepting new opportunities. Let's discuss your project.</p>
+            <div class="footer-cta-card">
+                <span class="section-tag tag-dark">GET IN TOUCH</span>
+                <h2>Let's Build Reliable Backend Systems Together</h2>
+                <p>Available for Java Software Engineer &amp; Backend Developer roles in Chennai or remote.</p>
+
+                <div class="contact-chips">
+                    <button class="contact-chip copy-trigger" data-copy="r2000gowtham@gmail.com" title="Click to copy email">
+                        <i class="fas fa-envelope"></i>
+                        <span>r2000gowtham@gmail.com</span>
+                        <small>Copy</small>
+                    </button>
+                    <button class="contact-chip copy-trigger" data-copy="+91 6383450564" title="Click to copy phone">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 6383450564</span>
+                        <small>Copy</small>
+                    </button>
+                    <div class="contact-chip">
+                        <i class="fas fa-location-dot"></i>
+                        <span>Chennai, Tamil Nadu, India</span>
+                    </div>
+                </div>
+
                 <div class="footer-btns">
-                    <a href="mailto:r2000gowtham@gmail.com" class="btn-primary">Email Me</a>
-                    <!-- LINKEDIN HYPERLINK -->
-                    <a href="https://linkedin.com/in/gowthamrajendran3920" target="_blank" class="btn-secondary">View LinkedIn Profile</a>
+                    <a href="mailto:r2000gowtham@gmail.com" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Email
+                    </a>
+                    <a href="https://linkedin.com/in/gowthamrajendran3920" target="_blank" rel="noopener noreferrer" class="btn-footer-outline">
+                        <i class="fab fa-linkedin"></i> LinkedIn Profile
+                    </a>
+                    <a href="Gowtham_Rajendran_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-footer-outline">
+                        <i class="fas fa-file-pdf"></i> View Resume
+                    </a>
                 </div>
             </div>
+
             <div class="footer-bottom">
-                <p>© <span id="year"></span> Gowtham Rajendran | Dharmapuri, India</p>
+                <p>&copy; <span id="year"></span> Gowtham R. All rights reserved.</p>
                 <div class="footer-socials">
-                    <a href="https://linkedin.com/in/gowthamrajendran3920" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="mailto:r2000gowtham@gmail.com"><i class="fas fa-envelope"></i></a>
+                    <a href="https://linkedin.com/in/gowthamrajendran3920" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/gowtham908" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:r2000gowtham@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+916383450564" aria-label="Phone"><i class="fas fa-phone"></i></a>
                 </div>
             </div>
         </div>
     </footer>
+
+    <!-- Copy Toast -->
+    <div id="toast" class="toast" role="status" aria-live="polite">Copied to clipboard!</div>
 
     <script src="script.js"></script>
 </body>
